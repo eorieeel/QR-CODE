@@ -1,0 +1,119 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap');
+
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Outfit', sans-serif;
+}
+
+body {
+font-family: 'Segoe UI', sans-serif;
+background-color: #d6e2f0;
+display: flex;
+
+padding: 152px 0 0  0;
+justify-content: center;
+align-items: center;
+}
+
+
+
+.card {
+  background-color: white;
+  width: 320px;
+  border-radius: 25px;
+  padding: 15px;
+  height: 497px;
+  position: relative;
+  overflow: hidden;
+}
+ 
+.card-image {
+  background-color: #2C7DFA;;
+  width: 288px;
+  height: 288px;
+  border-radius: 10px;
+  position: relative; /* ADICIONE ISSO */
+  overflow: hidden;
+  
+}
+
+.bola-azul {
+  position: absolute;
+ width: 328px;
+height: 328px;
+  background-color: #3685FF;;
+  border-radius: 50%;
+  z-index: 0;
+    bottom: 111px;
+  right: 90px;
+}
+
+.bola-azul2 {
+ position: absolute;
+  width: 270px;
+  height: 270px;
+  background-color: #3685FF;;
+  border-radius: 50%;
+  z-index: 0;
+   bottom: -200px;
+  right: -112px;
+
+}
+.qr { 
+  width: 100%;
+  height: auto;
+  max-width: 160px;
+  margin:  64px 64px 64px 64px;
+  z-index: 1;
+  position: relative;
+}
+
+
+
+h1 {
+color: #1F314F;
+text-align: center;
+font-size: 22px;
+font-style: normal;
+font-weight: 700;
+line-height: normal;
+margin-top: 13px;
+}
+
+p {
+font-size: 15px;
+font-style: normal;
+font-weight: 400;
+line-height: normal;
+letter-spacing: 0.188px;
+width: 256px;
+text-align: center;
+color: #7D889E;
+margin: 16px 16px 40px 16px;
+}
+
+
+
+
+/* Remove ou oculta a imagem de fundo se quiser usar background direto */
+
+
+/* Centraliza o QR Code */
+
+
+
+
+/* Media Queries para dispositivos móveis */
+@media screen and (max-width: 768px) {
+.card {
+  background-color: rgb(255, 255, 255);
+  
+}    
+
+} 
+
+  
+
